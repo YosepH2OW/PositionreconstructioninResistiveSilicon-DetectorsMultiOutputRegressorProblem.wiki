@@ -1,5 +1,5 @@
 Welcome to the PositionreconstructioninResistiveSilicon-DetectorsMultiOutputRegressorProblem wiki!
 
-[Position_reconstruction_in_Resistive_Silicon_Detectors_MultiOutputRegressor_Problem.pdf](https://github.com/user-attachments/files/17180187/Position_reconstruction_in_Resistive_Silicon_Detectors_MultiOutputRegressor_Problem.pdf)
+[Data_Science_Lab__Project_Assignment_Winter_2024.pdf](https://github.com/user-attachments/files/17180219/Data_Science_Lab__Project_Assignment_Winter_2024.pdf)
 
-[Data_Science_Lab__Project_Assignment_Winter_2024.pdf](https://github.com/user-attachments/files/17180188/Data_Science_Lab__Project_Assignment_Winter_2024.pdf)
+[Position_reconstruction_in_Resistive_Silicon_Detectors_MultiOutputRegressor_Problem.pdf](https://github.com/user-attachments/files/17180218/Position_reconstruction_in_Resistive_Silicon_Detectors_MultiOutputRegressor_Problem.pdf)
